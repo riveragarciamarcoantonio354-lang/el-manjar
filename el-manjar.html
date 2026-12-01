@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Manjar, restaurante gourmet y salón de eventos en Chicoloapan</title>
+<meta name="description" content="Restaurante gourmet y salón de eventos en Av. Libertad 90, Chicoloapan. Bodas, XV años, bautizos y cumpleaños. Pide tu cotización por WhatsApp.">
+<meta name="theme-color" content="#1E3B30">
+<!-- Vista previa al compartir en WhatsApp y Facebook. Al publicar la página, cambia og:url por la dirección real y og:image por una foto real del local. -->
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="El Manjar">
+<meta property="og:title" content="El Manjar · Restaurante gourmet y salón de eventos en Chicoloapan">
+<meta property="og:description" content="Cocina gourmet y salón para bodas, XV años y bautizos. Cotiza tu evento por WhatsApp.">
+<meta property="og:image" content="https://images.pexels.com/photos/17294687/pexels-photo-17294687/free-photo-of-decorated-table-in-restaurant.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<meta property="og:image:alt" content="Mesa decorada para un evento en El Manjar">
+<meta property="og:url" content="https://riveragarciamarcoantonio354-lang.github.io/el-manjar/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E3B30'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Didot,Bodoni 72,Georgia,serif' font-size='42' fill='%23D9BD80'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231E3B30'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-size='42' fill='%23D9BD80'%3EM%3C/text%3E%3C/svg%3E">
+<!-- Datos para Google: así entiende qué negocio es, dónde está y su horario -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":["Restaurant","EventVenue"],
+  "name":"Restaurante Gourmet El Manjar",
+  "description":"Restaurante gourmet y salón de eventos para bodas, XV años, bautizos y cumpleaños en Chicoloapan.",
+  "telephone":"+52 55 6506 9373",
+  "image":"https://images.pexels.com/photos/17294687/pexels-photo-17294687/free-photo-of-decorated-table-in-restaurant.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "address":{"@type":"PostalAddress","streetAddress":"Avenida Libertad 90, Cabecera Municipal","addressLocality":"Chicoloapan de Juárez","addressRegion":"Estado de México","postalCode":"56370","addressCountry":"MX"},
+  "geo":{"@type":"GeoCoordinates","latitude":19.4147655,"longitude":-98.9094389},
+  "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:30","closes":"19:00"}],
+  "servesCuisine":"Gourmet",
+  "priceRange":"$$",
+  "hasMap":"https://www.google.com/maps/search/?api=1&query=Restaurante+Gourmet+El+Manjar+Chicoloapan"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --verde:#1E3B30; --verde-2:#2C5444; --verde-3:#24463A;
+  --laton:#B08B45; --laton-2:#D9BD80;
+  --vino:#6B1E2A;
+  --tinta:#222222; --gris:#5E615E; --linea:#DEDAD0;
+  --papel:#FFFFFF; --hueso:#F3F1EC;
+  --display:"Bodoni Moda","Didot",Georgia,serif;
+  --texto:"Public Sans",system-ui,sans-serif;
+  --curva:cubic-bezier(.77,0,.18,1);
+  --suave:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--texto);font-size:17px;line-height:1.6;color:var(--tinta);background:var(--papel);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--laton);color:#fff}
+:focus-visible{outline:2px solid var(--laton);outline-offset:3px}
+.contenedor{width:min(1240px,90%);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.02;letter-spacing:-.015em}
+h2{font-size:clamp(2.6rem,6vw,5.4rem);margin-bottom:.35em}
+h3{font-size:1.6rem}
+p{max-width:62ch}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== Barra de progreso ===== */
+.progreso{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--laton);transform-origin:0 50%;transform:scaleX(0);z-index:100}
+
+/* ===== Preloader ===== */
+.carga{position:fixed;inset:0;z-index:200;background:var(--verde);color:#fff;display:none;flex-direction:column;justify-content:space-between;padding:5vh 5vw;transition:transform 1.1s var(--curva)}
+.js .carga{display:flex}
+.carga.fuera{transform:translateY(-100%)}
+.carga-nombre{font-family:var(--display);font-size:clamp(3rem,10vw,9rem);line-height:.9;overflow:hidden}
+.carga-nombre span{display:inline-block;transform:translateY(105%);transition:transform 1s var(--curva)}
+.carga.lista .carga-nombre span{transform:none}
+.carga-pie{display:flex;justify-content:space-between;align-items:flex-end;font-size:.95rem;color:#C9D6CF}
+.carga-num{font-family:var(--display);font-size:clamp(4rem,12vw,11rem);line-height:.8;color:var(--laton-2);font-variant-numeric:tabular-nums}
+
+/* ===== Cursor ===== */
+.cursor,.cursor-punto{position:fixed;top:0;left:0;pointer-events:none;z-index:150;border-radius:50%;display:none}
+.con-cursor .cursor,.con-cursor .cursor-punto{display:block}
+.cursor{width:40px;height:40px;margin:-20px 0 0 -20px;border:1px solid rgba(176,139,69,.8);display:grid;place-items:center;transition:width .35s var(--suave),height .35s var(--suave),margin .35s var(--suave),background .35s,border-color .35s}
+.cursor span{font-size:.8rem;font-weight:600;color:#fff;opacity:0;transition:opacity .2s}
+.cursor.grande{width:90px;height:90px;margin:-45px 0 0 -45px;background:var(--verde);border-color:var(--verde)}
+.cursor.grande span{opacity:1}
+.cursor.enlace{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(176,139,69,.15)}
+.cursor-punto{width:6px;height:6px;margin:-3px 0 0 -3px;background:var(--laton)}
+
+/* ===== Botones ===== */
+.boton{display:inline-flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:15px 28px;font:600 .95rem var(--texto);text-decoration:none;border:1.5px solid var(--verde);background:var(--verde);color:#fff;cursor:pointer;isolation:isolate;transition:color .45s var(--suave),border-color .45s}
+.boton::before{content:"";position:absolute;inset:0;background:var(--laton);transform:translateY(101%);transition:transform .5s var(--curva);z-index:-1}
+.boton:hover::before{transform:none}
+.boton:hover{border-color:var(--laton)}
+.boton.contorno{background:transparent;color:var(--verde)}
+.boton.contorno::before{background:var(--verde)}
+.boton.contorno:hover{color:#fff;border-color:var(--verde)}
+.boton.claro{background:#fff;color:var(--verde);border-color:#fff}
+.boton.wa{background:#1C8C4E;border-color:#1C8C4E}
+.boton.wa::before{background:#fff}
+.boton.wa:hover{color:#1C8C4E;border-color:#fff}
+.magnetico{transition:transform .4s var(--suave),color .45s var(--suave),border-color .45s}
+
+/* ===== Barra y encabezado ===== */
+.barra{background:var(--verde);color:#E9EFEA;font-size:.88rem}
+.barra .contenedor{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
+.estado{display:inline-flex;align-items:center;gap:8px}
+.estado i{width:8px;height:8px;border-radius:50%;background:#7BD88F;box-shadow:0 0 0 0 rgba(123,216,143,.7);animation:latido 2s infinite}
+.estado.cerrado i{background:#E38B8B;animation:none}
+@keyframes latido{70%{box-shadow:0 0 0 8px rgba(123,216,143,0)}100%{box-shadow:0 0 0 0 rgba(123,216,143,0)}}
+.barra a{text-decoration:none}
+header.cabecera{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--linea);transition:transform .5s var(--curva)}
+header.cabecera.oculta{transform:translateY(-100%)}
+.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;height:72px}
+.marca{font-family:var(--display);font-size:1.7rem;text-decoration:none;color:var(--verde)}
+.cabecera nav{display:flex;gap:30px;align-items:center}
+.cabecera nav a:not(.boton){text-decoration:none;font-size:.95rem;position:relative}
+.cabecera nav a:not(.boton)::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--laton);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--curva)}
+.cabecera nav a:not(.boton):hover::after{transform:scaleX(1);transform-origin:left}
+.cabecera nav .boton{padding:10px 18px}
+.abrir-menu{display:none;background:none;border:1px solid var(--linea);padding:8px 14px;font:inherit;cursor:pointer}
+
+/* ===== Revelados ===== */
+.linea{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.linea > span{display:inline-block;transition:transform 1.1s var(--curva)}
+.js .revela .linea > span{transform:translateY(110%)}
+.js .revela.visto .linea > span{transform:none}
+.js .sube{opacity:0;transform:translateY(40px);transition:opacity 1s var(--suave),transform 1s var(--suave)}
+.js .sube.visto{opacity:1;transform:none}
+
+/* Fotos con cortinilla */
+.foto{background:var(--verde);position:relative;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--curva)}
+.js .foto.cortina{clip-path:inset(100% 0 0 0);transition:clip-path 1.3s var(--curva)}
+.js .foto.cortina img{transform:scale(1.35)}
+.js .foto.cortina.visto{clip-path:inset(0 0 0 0)}
+.js .foto.cortina.visto img{transform:scale(1)}
+.panel.sin-img::after{display:none}
+.foto.sin-img::after{content:attr(data-alt);position:absolute;inset:auto 16px 16px;color:#E9EFEA;font-size:.85rem}
+
+/* ===== Portada ===== */
+.portada{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 110px);border-bottom:1px solid var(--linea)}
+.portada-texto{display:flex;flex-direction:column;justify-content:space-between;padding:7vh 5vw 5vh}
+.portada h1{font-size:clamp(4.5rem,11.5vw,11rem);color:var(--verde);line-height:.86;letter-spacing:-.035em}
+.portada h1 .palabra{display:block;overflow:hidden;padding-bottom:.06em}
+.portada h1 .letra{display:inline-block;transition:transform 1.2s var(--curva)}
+.js .portada h1 .letra{transform:translateY(105%)}
+.js .entrada .portada h1 .letra{transform:none}
+.portada .subtitulo{display:block;font-size:clamp(1.5rem,2.6vw,2.4rem);font-style:italic;font-family:var(--display);color:var(--tinta);margin-top:.5em;line-height:1.15}
+.portada .intro{font-size:1.15rem;color:var(--gris);margin:28px 0 30px;max-width:44ch}
+.acciones{display:flex;gap:12px;flex-wrap:wrap}
+.js .portada .aparece{opacity:0;transform:translateY(24px);transition:opacity 1s var(--suave),transform 1s var(--suave)}
+.js .entrada .portada .aparece{opacity:1;transform:none}
+.portada-datos{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:44px;margin-top:48px;padding-top:24px;border-top:1px solid var(--linea);font-size:.92rem}
+.portada-datos b{display:block;font-family:var(--display);font-size:2rem;font-weight:500;color:var(--verde);font-variant-numeric:tabular-nums}
+.portada-foto{position:relative;overflow:hidden;background:var(--verde)}
+.portada-foto .marco{position:absolute;inset:0;transition:clip-path 1.6s var(--curva)}
+.js .portada-foto .marco{clip-path:inset(0 0 100% 0)}
+.js .entrada .portada-foto .marco{clip-path:inset(0)}
+.portada-foto img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.portada-foto .sello{position:absolute;right:28px;bottom:28px;width:118px;height:118px;color:#fff;animation:gira 22s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+
+/* ===== Marquesina ===== */
+.marquesina{background:var(--verde);color:#fff;overflow:hidden;padding:26px 0;border-block:1px solid var(--verde-2)}
+.marquesina-pista{display:flex;width:max-content;will-change:transform}
+.marquesina-pista span{font-family:var(--display);font-style:italic;font-size:clamp(2.2rem,5vw,4.4rem);line-height:1;white-space:nowrap;padding-right:.9em;display:flex;align-items:center;gap:.9em}
+.marquesina-pista span::after{content:"";width:.28em;height:.28em;background:var(--laton-2);transform:rotate(45deg);display:inline-block}
+
+section{padding:140px 0}
+.portada>*,.restaurante>*,.cotiza-grid>*,.visita>*,.salon-cabeza>*{min-width:0}
+
+/* ===== Restaurante y carta ===== */
+.restaurante{display:grid;grid-template-columns:5fr 7fr;gap:90px;align-items:start}
+.restaurante .fotos{display:grid;gap:14px;position:sticky;top:110px}
+.restaurante .fotos .foto{aspect-ratio:4/5}
+.restaurante .fotos .foto.ancha{aspect-ratio:16/10}
+.restaurante .lead{color:var(--gris);font-size:1.1rem}
+.carta{margin-top:56px}
+.carta-tabs{display:flex;gap:4px;border-bottom:1px solid var(--linea);margin-bottom:6px;overflow-x:auto;position:relative}
+.carta-tabs button{background:none;border:0;padding:12px 16px;font:500 .95rem var(--texto);color:var(--gris);cursor:pointer;white-space:nowrap;transition:color .3s}
+.carta-tabs button[aria-selected="true"]{color:var(--verde)}
+.carta-tabs .indicador{position:absolute;bottom:0;height:2px;background:var(--laton);transition:left .5s var(--curva),width .5s var(--curva)}
+.platillo{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:22px 0;border-bottom:1px solid var(--linea);position:relative;transition:padding .45s var(--curva)}
+.platillo::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:100%;background:var(--verde);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--curva)}
+.platillo:hover{padding-left:14px}
+.platillo:hover::before{transform:scaleX(1)}
+.platillo h3{font-size:1.45rem}
+.platillo .precio{font-family:var(--display);font-size:1.35rem;color:var(--vino)}
+.platillo p{grid-column:1/-1;font-size:.93rem;color:var(--gris)}
+.platillo{animation:entra .7s var(--suave) both}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}}
+.aviso{font-size:.85rem;color:var(--gris);margin-top:18px}
+.flotante{position:fixed;top:0;left:0;width:230px;height:290px;pointer-events:none;z-index:60;overflow:hidden;opacity:0;transform:scale(.6);transition:opacity .35s,transform .45s var(--suave);background:var(--verde)}
+.flotante.on{opacity:1;transform:scale(1)}
+.flotante img{width:100%;height:100%;object-fit:cover}
+
+/* ===== Salón: recorrido horizontal ===== */
+.salon{background:var(--hueso);padding-bottom:0}
+.salon-cabeza{display:grid;grid-template-columns:7fr 5fr;gap:60px;align-items:end;margin-bottom:20px}
+.salon-cabeza p{color:var(--gris);font-size:1.1rem}
+.recorrido{position:relative}
+.recorrido-fijo{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden}
+.recorrido-pista{display:flex;gap:24px;padding-left:5vw;will-change:transform}
+.panel{flex:none;height:70vh;position:relative}
+.panel.foto{width:52vw}
+.panel.foto.angosta{width:32vw}
+.panel.texto{width:34vw;background:var(--verde);color:#fff;padding:48px;display:flex;flex-direction:column;justify-content:space-between}
+.panel.texto h3{font-size:clamp(2rem,3vw,3rem);color:#fff}
+.panel.texto ul{list-style:none}
+.panel.texto li{padding:12px 0;border-bottom:1px solid #3C6656;font-size:1.05rem}
+.panel .pie-foto{position:absolute;left:20px;bottom:18px;color:#fff;font-size:.88rem;z-index:2;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.recorrido-cuenta{position:absolute;right:5vw;bottom:5vh;font-family:var(--display);font-size:1.2rem;color:var(--verde);font-variant-numeric:tabular-nums}
+
+/* ===== Pasos apilados ===== */
+.pasos-sec{background:var(--hueso);padding-top:80px}
+.pila{display:grid;gap:0;margin-top:50px}
+.tarjeta{position:sticky;top:110px;min-height:340px;display:grid;grid-template-columns:auto 1fr auto;gap:50px;align-items:center;padding:50px 56px;background:#fff;border:1px solid var(--linea);margin-bottom:28px;box-shadow:0 -20px 40px -30px rgba(0,0,0,.25);transform-origin:50% 0;transition:transform .2s linear}
+.tarjeta:nth-child(2){top:130px;background:var(--verde);color:#fff;border-color:var(--verde)}
+.tarjeta:nth-child(3){top:150px;background:var(--vino);color:#fff;border-color:var(--vino)}
+.tarjeta .num{font-family:var(--display);font-size:clamp(5rem,10vw,9rem);line-height:.8;color:var(--laton)}
+.tarjeta h3{font-size:clamp(2rem,3.5vw,3.2rem);margin-bottom:12px}
+.tarjeta p{font-size:1.08rem;opacity:.85}
+.tarjeta .boton{white-space:nowrap}
+
+/* ===== Paquetes ===== */
+.tabla-wrap{overflow-x:auto;margin-top:40px}
+table.paquetes{width:100%;border-collapse:collapse;min-width:680px}
+.paquetes th,.paquetes td{padding:18px;text-align:left;border-bottom:1px solid var(--linea)}
+.paquetes thead th{font-family:var(--display);font-size:1.8rem;font-weight:500;color:var(--verde);vertical-align:bottom}
+.paquetes thead th small{display:block;font-family:var(--texto);font-size:.85rem;color:var(--gris);font-weight:400;margin-top:4px}
+.paquetes thead th:first-child{width:34%}
+.paquetes tbody th{font-weight:500}
+.paquetes tbody tr{transition:background .3s}
+.paquetes tbody tr:hover{background:#FAF8F3}
+.paquetes td{text-align:center;color:var(--verde);font-size:1.1rem}
+.paquetes td.no{color:#B9B6AE}
+.paquetes .col-destacada{background:var(--hueso)}
+.paquetes tfoot td{border:0;padding-top:26px}
+.paquetes tfoot .boton{width:100%;padding:13px 10px}
+
+/* ===== Cotizador ===== */
+.cotiza{background:var(--verde);color:#EEF2EF;overflow:hidden}
+.cotiza h2{color:#fff}
+.cotiza-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+.cotiza-grid > div > p{color:#C9D6CF;font-size:1.1rem;margin-bottom:34px}
+form label{display:block;font-size:.9rem;font-weight:600;margin:20px 0 8px;color:#fff}
+form input,form select{width:100%;padding:13px 14px;font:inherit;font-size:1rem;border:1px solid #4A6B5D;background:var(--verde-3);color:#fff;transition:border-color .3s}
+form input:focus,form select:focus{outline:2px solid var(--laton);outline-offset:0;border-color:var(--laton)}
+form input::placeholder{color:#8FA89C}
+.dos-campos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.opciones{display:flex;flex-wrap:wrap;gap:8px;position:relative}
+.opciones input{position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none}
+.opciones label{margin:0;font-weight:500;padding:9px 16px;border:1px solid #4A6B5D;cursor:pointer;color:#D7E1DB;transition:background .3s,color .3s,border-color .3s}
+.opciones label:hover{border-color:#fff}
+.opciones input:checked + label{background:#fff;color:var(--verde);border-color:#fff}
+.opciones input:focus-visible + label{outline:2px solid var(--laton)}
+form .boton{margin-top:30px;width:100%;font-size:1rem;padding:17px}
+.nota-form{font-size:.85rem;color:#A9BDB2;margin-top:12px}
+.escena{perspective:1200px}
+.invitacion{background:#FFFDF8;color:var(--tinta);padding:18px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);transform:rotate(1.5deg);transform-style:preserve-3d;transition:transform .6s var(--suave);position:relative}
+.invitacion::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(400px circle at var(--bx,50%) var(--by,0%),rgba(255,255,255,.55),transparent 45%);mix-blend-mode:soft-light}
+.invitacion-borde{border:1px solid var(--laton);outline:1px solid var(--laton);outline-offset:-8px;padding:58px 40px;text-align:center;min-height:540px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.invitacion .orn{width:90px;margin:0 auto 18px;color:var(--laton)}
+.invitacion .tipo{font-family:var(--display);font-style:italic;font-size:1.35rem;color:var(--gris)}
+.invitacion .nombre{font-family:var(--display);font-size:clamp(2.4rem,4.2vw,3.6rem);color:var(--verde);line-height:1.05;margin:10px 0 18px;transform:translateZ(40px)}
+.invitacion .nombre.cambio{animation:tinta .6s var(--suave)}
+@keyframes tinta{from{opacity:0;filter:blur(6px);transform:translateZ(40px) translateY(8px)}}
+.invitacion .fecha{font-family:var(--display);font-size:1.4rem}
+.invitacion .detalle{font-size:.95rem;color:var(--gris);margin-top:4px}
+.invitacion .lugar{margin-top:28px;padding-top:20px;border-top:1px solid var(--linea);font-size:.92rem;color:var(--gris)}
+.invitacion .lugar b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--tinta);font-weight:500}
+
+/* ===== Visítanos ===== */
+.visita{display:grid;grid-template-columns:5fr 7fr;gap:70px;align-items:stretch}
+.visita address{font-style:normal;font-size:1.1rem;margin:10px 0 28px}
+table.horario{width:100%;border-collapse:collapse;font-size:.98rem;margin-bottom:30px}
+.horario td{padding:11px 0;border-bottom:1px solid var(--linea)}
+.horario td:last-child{text-align:right;color:var(--gris)}
+.horario tr.hoy td{font-weight:600;color:var(--verde)}
+.mapa{min-height:460px;background:var(--hueso)}
+.mapa iframe{width:100%;height:100%;min-height:460px;border:0;display:block;filter:grayscale(.6) contrast(1.05)}
+
+/* ===== Pie gigante ===== */
+footer{background:var(--verde);color:#C9D6CF;padding:90px 0 30px;overflow:hidden}
+.pie-arriba{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:60px}
+.pie-arriba h3{color:#fff;font-size:clamp(2rem,4vw,3.4rem);max-width:16ch}
+.pie-arriba .acciones .boton.contorno{color:#fff;border-color:#fff}
+.pie-arriba .acciones .boton.contorno::before{background:#fff}
+.pie-arriba .acciones .boton.contorno:hover{color:var(--verde)}
+.gigante{font-family:var(--display);font-size:clamp(5rem,21.5vw,22rem);line-height:.78;color:#fff;letter-spacing:-.045em;white-space:nowrap;display:flex;justify-content:center}
+.gigante span{display:inline-block;transition:transform 1.2s var(--curva)}
+.js .gigante span{transform:translateY(100%)}
+.js .gigante.visto span{transform:none}
+.pie-abajo{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:.85rem;margin-top:40px;padding-top:22px;border-top:1px solid #3C6656}
+.pie-abajo p{max-width:none}
+/* Reseñas */
+.resenas{background:var(--papel)}
+.resenas-cabeza{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:50px}
+.calif{display:flex;align-items:center;gap:22px}
+.calif b{font-family:var(--display);font-size:clamp(5rem,9vw,8rem);line-height:.8;color:var(--verde);font-weight:500}
+.calif .estrellas{color:var(--laton);font-size:1.4rem;letter-spacing:3px}
+.calif small{display:block;color:var(--gris);font-size:.95rem}
+.resenas-lista{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--linea)}
+.resena{padding:34px 34px 34px 0;border-right:1px solid var(--linea)}
+.resena + .resena{padding-left:34px}
+.resena:last-child{border-right:0}
+.resena blockquote{font-family:var(--display);font-size:1.45rem;line-height:1.3;margin-bottom:18px}
+.resena cite{font-style:normal;font-size:.9rem;color:var(--gris)}
+.resenas-vacio{padding:40px 0;border-top:1px solid var(--linea);color:var(--gris);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.redes{display:flex;gap:18px}
+.redes a{color:#fff;text-decoration:none;border-bottom:1px solid #6E9283;padding-bottom:2px}
+.redes a:hover{border-color:#fff}
+@media (max-width:980px){.resenas-lista{grid-template-columns:1fr}.resena,.resena+.resena{padding:28px 0;border-right:0;border-bottom:1px solid var(--linea)}}
+
+.wa-flotante{position:fixed;right:20px;bottom:20px;z-index:50;display:flex;align-items:center;gap:10px;background:#1C8C4E;color:#fff;text-decoration:none;padding:12px 18px 12px 14px;font-weight:600;font-size:.92rem;box-shadow:0 10px 30px -8px rgba(0,0,0,.45);transform:translateY(140%);transition:transform .6s var(--curva),background .3s}
+.wa-flotante.on{transform:none}
+.wa-flotante:hover{background:#16733F}
+
+/* ===== Responsive ===== */
+@media (max-width:980px){
+  .cabecera nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:20px 5%;border-bottom:1px solid var(--linea);gap:18px}
+  .cabecera nav.abierto{display:flex}
+  .abrir-menu{display:block}
+  .portada{grid-template-columns:1fr}
+  .portada-foto{min-height:62vh;order:-1}
+  .restaurante,.salon-cabeza,.cotiza-grid,.visita{grid-template-columns:1fr;gap:44px}
+  .restaurante .fotos{position:static;grid-template-columns:1fr 1fr}
+  .restaurante .fotos .foto,.restaurante .fotos .foto.ancha{aspect-ratio:4/5}
+  .recorrido{height:auto!important}
+  .recorrido-fijo{position:static;height:auto;padding:30px 0 80px;overflow-x:auto;scroll-snap-type:x mandatory}
+  .recorrido-pista{transform:none!important;padding-right:5vw}
+  .panel{height:62vh;scroll-snap-align:start}
+  .panel.foto,.panel.foto.angosta{width:80vw}
+  .panel.texto{width:80vw;padding:32px}
+  .recorrido-cuenta{display:none}
+  .tarjeta{grid-template-columns:1fr;gap:18px;padding:36px 28px;top:90px}
+  .tarjeta:nth-child(2){top:100px}.tarjeta:nth-child(3){top:110px}
+  .invitacion{transform:none}
+  section{padding:90px 0}
+  .flotante{display:none}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .portada-datos{grid-template-columns:1fr 1fr;gap:22px}
+  .dos-campos{grid-template-columns:1fr}
+  .invitacion-borde{padding:40px 22px;min-height:0}
+  .wa-flotante span{display:none}
+  .wa-flotante{padding:14px}
+  .portada-foto .sello{width:84px;height:84px;right:16px;bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .revela .linea>span,.js .sube,.js .foto.cortina,.js .foto.cortina img,.js .portada h1 .letra,.js .portada .aparece,.js .portada-foto .marco,.js .gigante span{transform:none!important;opacity:1!important;clip-path:none!important}
+  .carga{display:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="progreso" id="progreso"></div>
+
+<div class="carga" id="carga" aria-hidden="true">
+  <div class="carga-nombre" id="carga-nombre"></div>
+  <div class="carga-pie"><span>Chicoloapan de Juárez</span><span class="carga-num" id="carga-num">0</span></div>
+</div>
+
+<div class="cursor" id="cursor"><span id="cursor-txt">Ver</span></div>
+<div class="cursor-punto" id="cursor-punto"></div>
+<div class="flotante" id="flotante"><img alt=""></div>
+
+<div class="barra">
+  <div class="contenedor">
+    <span class="estado" id="estado"><i></i><span id="estado-txt">Abierto hoy de 8:30 a 19:00</span></span>
+    <span><a href="tel:+525565069373">55 6506 9373</a> &nbsp;&nbsp; Av. Libertad 90, Chicoloapan</span>
+  </div>
+</div>
+
+<header class="cabecera" id="cabecera">
+  <div class="contenedor">
+    <a href="#inicio" class="marca">El Manjar</a>
+    <button class="abrir-menu" id="abrir-menu" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav id="nav">
+      <a href="#restaurante">Restaurante</a>
+      <a href="#salon">Salón de eventos</a>
+      <a href="#resenas">Opiniones</a>
+      <a href="#paquetes">Paquetes</a>
+      <a href="#visitanos">Cómo llegar</a>
+      <a href="#cotiza" class="boton magnetico">Pedir cotización</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+<div class="portada">
+  <div class="portada-texto">
+    <div>
+      <h1 aria-label="El Manjar"><span class="palabra" data-letras>El</span><span class="palabra" data-letras>Manjar</span></h1>
+      <span class="subtitulo aparece" style="transition-delay:.9s">restaurante gourmet y salón de eventos</span>
+      <p class="intro aparece" style="transition-delay:1s">Carne fresca preparada el mismo día, postres de la casa y un salón para celebrar bodas, XV años y bautizos en el centro de Chicoloapan.</p>
+      <div class="acciones aparece" style="transition-delay:1.1s">
+        <a href="#cotiza" class="boton magnetico">Cotizar un evento</a>
+        <a href="#restaurante" class="boton contorno magnetico">Ver la carta</a>
+      </div>
+    </div>
+    <div class="portada-datos aparece" style="transition-delay:1.25s">
+      <div><b data-cuenta="4.6" data-dec="1">0</b>de calificación en Google</div>
+      <div><b data-cuenta="113">0</b>reseñas de clientes</div>
+      <div><b>Mar a dom</b>de 8:30 a 19:00</div>
+    </div>
+  </div>
+  <div class="portada-foto">
+    <div class="marco foto" data-alt="Foto del salón montado" data-cursor="Ver">
+      <img id="foto-portada" src="https://images.pexels.com/photos/17294687/pexels-photo-17294687/free-photo-of-decorated-table-in-restaurant.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Mesa decorada para un evento">
+    </div>
+    <svg class="sello" viewBox="0 0 120 120" aria-hidden="true">
+      <defs><path id="circulo" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+      <text font-family="Public Sans" font-size="10.5" letter-spacing="3.2" fill="currentColor"><textPath href="#circulo">Cocina gourmet · Salón de eventos · Chicoloapan ·</textPath></text>
+      <path d="M60 48l12 12-12 12-12-12z" fill="none" stroke="currentColor"/>
+    </svg>
+  </div>
+</div>
+
+<div class="marquesina" aria-hidden="true">
+  <div class="marquesina-pista" id="marquesina">
+    <span>Bodas</span><span>XV años</span><span>Bautizos</span><span>Primeras comuniones</span><span>Cumpleaños</span><span>Posadas</span>
+  </div>
+</div>
+
+<section id="restaurante">
+  <div class="contenedor restaurante">
+    <div class="fotos">
+      <div class="foto cortina" data-alt="Foto de un corte de la casa" data-cursor="Ver"><img loading="lazy" src="https://images.pexels.com/photos/299348/pexels-photo-299348.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Corte de res servido con verduras"></div>
+      <div class="foto cortina ancha" data-alt="Foto de un postre" data-cursor="Ver"><img loading="lazy" src="https://images.pexels.com/photos/32084630/pexels-photo-32084630/free-photo-of-elegant-creme-brulee-dessert-presentation.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Postre de la casa"></div>
+    </div>
+    <div>
+      <h2 class="revela" data-lineas>Comer bien sin ir hasta la ciudad</h2>
+      <p class="lead sube">Abrimos de martes a domingo para desayunos, comidas y cenas tempranas. La carne llega fresca y se cocina el mismo día, las bebidas se preparan en barra y los postres son nuestros.</p>
+      <div class="carta sube">
+        <div class="carta-tabs" role="tablist" id="tabs"><span class="indicador" id="indicador"></span></div>
+        <div id="platillos" role="tabpanel"></div>
+        <p class="aviso">Platillos y precios de muestra. Se cambian por la carta real de El Manjar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="salon" class="salon">
+  <div class="contenedor salon-cabeza">
+    <h2 class="revela" data-lineas>Un salón para el día que tu familia va a recordar</h2>
+    <p class="sube">Rentamos el salón completo para bodas, XV años, bautizos, primeras comuniones, cumpleaños y posadas de empresa. La comida sale de nuestra propia cocina.</p>
+  </div>
+  <div class="recorrido" id="recorrido">
+    <div class="recorrido-fijo">
+      <div class="recorrido-pista" id="pista">
+        <div class="panel foto" data-alt="Foto del salón completo" data-cursor="Ver"><img loading="lazy" src="https://images.pexels.com/photos/35143280/pexels-photo-35143280/free-photo-of-elegant-wedding-table-setup-with-reserved-sign.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Mesa de boda con letrero de reservado"><span class="pie-foto">El salón montado para boda</span></div>
+        <div class="panel texto">
+          <h3>Lo que tiene el salón</h3>
+          <ul><li>Pista para bailar</li><li>Plataforma para sonido o grupo</li><li>Juegos para niños</li><li>Cocina propia</li><li>Recibidor y baños amplios</li></ul>
+        </div>
+        <div class="panel foto angosta" data-alt="Foto de la vajilla" data-cursor="Ver"><img loading="lazy" src="https://images.pexels.com/photos/17001811/pexels-photo-17001811/free-photo-of-tableware-on-table-in-restaurant.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Vajilla montada en mesa"><span class="pie-foto">Mesas listas para tus invitados</span></div>
+        <div class="panel foto" data-alt="Foto de la cena" data-cursor="Ver"><img loading="lazy" src="https://images.pexels.com/photos/8697542/pexels-photo-8697542.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Cena con vino"><span class="pie-foto">Banquete de nuestra cocina</span></div>
+        <div class="panel texto" style="background:var(--vino)">
+          <h3>¿Te imaginas tu fiesta aquí?</h3>
+          <div><p style="margin-bottom:24px;color:#F1DADD">Ven a conocer el salón de martes a domingo, sin compromiso.</p><a href="#cotiza" class="boton claro magnetico">Agendar visita</a></div>
+        </div>
+      </div>
+      <div class="recorrido-cuenta" id="cuenta">1 / 5</div>
+    </div>
+  </div>
+</section>
+
+<section class="pasos-sec">
+  <div class="contenedor">
+    <h2 class="revela" data-lineas>Así apartas tu fecha</h2>
+    <div class="pila" id="pila">
+      <div class="tarjeta"><span class="num">1</span><div><h3>Visita el salón</h3><p>Te lo enseñamos de martes a domingo, sin compromiso, para que veas el espacio con tus propios ojos.</p></div><a href="#cotiza" class="boton contorno magnetico">Agendar</a></div>
+      <div class="tarjeta"><span class="num">2</span><div><h3>Prueba el menú</h3><p>Antes de firmar haces una degustación del menú de tu evento y eliges los platillos.</p></div></div>
+      <div class="tarjeta"><span class="num">3</span><div><h3>Todo por escrito</h3><p>El contrato dice exactamente lo que incluye tu paquete, marca por marca. Lo que firmas es lo que se sirve.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="resenas" id="resenas">
+  <div class="contenedor">
+    <div class="resenas-cabeza">
+      <h2 class="revela" data-lineas>Lo que dicen quienes ya vinieron</h2>
+      <div class="calif sube"><b>4.6</b><div><span class="estrellas" aria-label="4.6 de 5 estrellas">★★★★★</span><small>Calificación en Google, más de 100 reseñas</small></div></div>
+    </div>
+    <div id="resenas-lista"></div>
+  </div>
+</section>
+
+<section id="paquetes">
+  <div class="contenedor">
+    <h2 class="revela" data-lineas>Compara los paquetes</h2>
+    <p class="sube" style="color:var(--gris);font-size:1.1rem">Lo que ves aquí es lo que se sirve el día de tu evento.</p>
+    <div class="tabla-wrap sube">
+      <table class="paquetes">
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">Incluye</span></th>
+            <th scope="col">Familiar<small>Reuniones y bautizos</small></th>
+            <th scope="col" class="col-destacada">Fiesta<small>XV años y cumpleaños</small></th>
+            <th scope="col">Gala<small>Bodas</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Renta del salón, mesas y mantelería</th><td>✓</td><td class="col-destacada">✓</td><td>✓</td></tr>
+          <tr><th scope="row">Meseros durante todo el evento</th><td>✓</td><td class="col-destacada">✓</td><td>✓</td></tr>
+          <tr><th scope="row">Menú</th><td>3 tiempos</td><td class="col-destacada">4 tiempos</td><td>4 tiempos</td></tr>
+          <tr><th scope="row">Refrescos y aguas</th><td>✓</td><td class="col-destacada">✓</td><td>✓</td></tr>
+          <tr><th scope="row">DJ y luces de pista</th><td class="no">—</td><td class="col-destacada">✓</td><td>✓</td></tr>
+          <tr><th scope="row">Mesa de postres</th><td class="no">—</td><td class="col-destacada">✓</td><td>✓</td></tr>
+          <tr><th scope="row">Barra libre</th><td class="no">—</td><td class="col-destacada no">—</td><td>✓</td></tr>
+          <tr><th scope="row">Coordinador el día del evento</th><td class="no">—</td><td class="col-destacada">✓</td><td>✓</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td></td>
+            <td><a href="#cotiza" class="boton contorno" data-paquete="Familiar">Cotizar Familiar</a></td>
+            <td class="col-destacada"><a href="#cotiza" class="boton" data-paquete="Fiesta">Cotizar Fiesta</a></td>
+            <td><a href="#cotiza" class="boton contorno" data-paquete="Gala">Cotizar Gala</a></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="aviso">Paquetes de muestra. Se ajustan a lo que ofrece El Manjar.</p>
+  </div>
+</section>
+
+<section id="cotiza" class="cotiza">
+  <div class="contenedor cotiza-grid">
+    <div>
+      <h2 class="revela" data-lineas>Arma tu evento y mándanoslo</h2>
+      <p class="sube">Llena los datos y mira cómo se arma tu invitación. Al enviar se abre WhatsApp con tu mensaje listo y te contestamos con precio y fechas disponibles.</p>
+      <form id="form" class="sube">
+        <label>Tipo de evento</label>
+        <div class="opciones" id="tipos"></div>
+        <div class="dos-campos">
+          <div><label for="nombre">¿Quién celebra?</label><input id="nombre" placeholder="Ej. Valeria" autocomplete="off"></div>
+          <div><label for="fecha">Fecha</label><input id="fecha" type="date"></div>
+        </div>
+        <div class="dos-campos">
+          <div><label for="invitados">Invitados</label><input id="invitados" type="number" min="10" max="500" step="10" value="120"></div>
+          <div><label for="paquete">Paquete</label>
+            <select id="paquete"><option>Familiar</option><option selected>Fiesta</option><option>Gala</option><option>Todavía no sé</option></select></div>
+        </div>
+        <button class="boton wa" type="submit">Enviar por WhatsApp</button>
+        <p class="nota-form">Se envía al 55 6506 9373. No guardamos tus datos.</p>
+      </form>
+    </div>
+    <div class="escena sube">
+      <div class="invitacion" id="invitacion" aria-live="polite">
+        <div class="invitacion-borde">
+          <svg class="orn" viewBox="0 0 90 14" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 7h34M56 7h34"/><path d="M45 1l6 6-6 6-6-6z"/></svg>
+          <div class="tipo" id="inv-tipo">Mis XV años</div>
+          <div class="nombre" id="inv-nombre">Valeria</div>
+          <div class="fecha" id="inv-fecha">Elige una fecha</div>
+          <div class="detalle" id="inv-detalle">120 invitados, paquete Fiesta</div>
+          <div class="lugar"><b>El Manjar</b>Av. Libertad 90, Chicoloapan de Juárez</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visitanos">
+  <div class="contenedor visita">
+    <div>
+      <h2 class="revela" data-lineas>Cómo llegar</h2>
+      <address class="sube">Av. Libertad 90, Cabecera Municipal<br>Chicoloapan de Juárez, Estado de México</address>
+      <table class="horario sube" id="horario"></table>
+      <div class="acciones sube">
+        <a class="boton magnetico" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Gourmet+El+Manjar+Avenida+Libertad+90+Chicoloapan">Abrir en Google Maps</a>
+        <a class="boton contorno magnetico" href="tel:+525565069373">Llamar</a>
+      </div>
+    </div>
+    <div class="mapa foto cortina" data-alt="Mapa">
+      <iframe loading="lazy" title="Mapa de El Manjar" src="https://maps.google.com/maps?q=Restaurante%20Gourmet%20El%20Manjar%2C%20Avenida%20Libertad%2090%2C%20Chicoloapan&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="contenedor">
+    <div class="pie-arriba">
+      <h3>Tu mesa, o tu fiesta, te espera en Av. Libertad 90.</h3>
+      <div class="acciones">
+        <a href="#cotiza" class="boton claro magnetico">Pedir cotización</a>
+        <a href="tel:+525565069373" class="boton contorno magnetico">55 6506 9373</a>
+      </div>
+    </div>
+  </div>
+  <div class="gigante" id="gigante" aria-hidden="true"></div>
+  <div class="contenedor">
+    <div class="pie-abajo">
+      <div class="redes" id="redes"></div>
+      <p>El Manjar, restaurante gourmet y salón de eventos. Chicoloapan de Juárez.</p>
+      <p>Propuesta de página hecha por <a href="https://github.com/riveragarciamarcoantonio354-lang" target="_blank" rel="noopener">Cullinan</a>. Fotos de muestra de Pexels.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-flotante" id="wa-flotante" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+  <span>Escríbenos</span>
+</a>
+
+<script>
+(()=>{
+const WA="525565069373";
+const $=id=>document.getElementById(id);
+const reducido=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* =====================================================================
+   AJUSTES DEL NEGOCIO: cambia solo esta parte
+   ===================================================================== */
+const AJUSTES={
+  facebook:'',   // ej. 'https://www.facebook.com/elmanjarchicoloapan'
+  instagram:'',  // ej. 'https://www.instagram.com/elmanjar'
+  tiktok:'',
+  resenasGoogle:'https://www.google.com/maps/search/?api=1&query=Restaurante+Gourmet+El+Manjar+Chicoloapan',
+  // Copia aquí reseñas reales de Google (con permiso del restaurante). Si se deja vacío, se muestra el botón a Google.
+  resenas:[
+    // {texto:'La comida es excelente y el salón muy amplio.', autor:'Nombre del cliente', detalle:'Boda, 2026'},
+  ],
+  // ID de Google Analytics (G-XXXXXXX) para contar cuántas personas mandan su cotización
+  analitica:''
+};
+const escritorio=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const lerp=(a,b,t)=>a+(b-a)*t;
+
+/* ---------- Partir textos ---------- */
+document.querySelectorAll('[data-letras]').forEach((el,w)=>{
+  el.innerHTML=[...el.textContent].map((c,i)=>`<span class="letra" style="transition-delay:${.25+w*.12+i*.045}s">${c}</span>`).join('');
+});
+function partirLineas(){
+  document.querySelectorAll('[data-lineas]').forEach(el=>{
+    const texto=el.dataset.texto||(el.dataset.texto=el.textContent.trim());
+    el.setAttribute('aria-label',texto);
+    el.innerHTML=texto.split(/\s+/).map(p=>`<span class="pal">${p}</span>`).join(' ');
+    const grupos=[];let top=null;
+    el.querySelectorAll('.pal').forEach(s=>{const t=s.offsetTop;if(t!==top){grupos.push([]);top=t}grupos[grupos.length-1].push(s.textContent)});
+    el.innerHTML=grupos.map((g,i)=>`<span class="linea" aria-hidden="true"><span style="transition-delay:${i*.09}s">${g.join(' ')}</span></span>`).join('');
+  });
+}
+partirLineas();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(partirLineas);
+let tPartir;let anchoPrevio=innerWidth;
+addEventListener('resize',()=>{if(innerWidth===anchoPrevio)return;anchoPrevio=innerWidth;clearTimeout(tPartir);tPartir=setTimeout(partirLineas,200)});
+const gig=$('gigante');
+gig.innerHTML=[...'El Manjar'].map((c,i)=>`<span style="transition-delay:${i*.05}s">${c===' '?'&nbsp;':c}</span>`).join('');
+
+/* ---------- Preloader ---------- */
+const carga=$('carga');
+$('carga-nombre').innerHTML=[...'El Manjar'].map((c,i)=>`<span style="transition-delay:${i*.04}s">${c===' '?'&nbsp;':c}</span>`).join('');
+function arrancar(){document.body.classList.add('entrada');iniciarCuentas(document.querySelector('.portada'))}
+let yaVisto=false;try{yaVisto=sessionStorage.getItem('manjar-visto')==='1';sessionStorage.setItem('manjar-visto','1')}catch(e){}
+if(reducido||yaVisto){carga.remove();arrancar()}
+else{
+  requestAnimationFrame(()=>carga.classList.add('lista'));
+  let n=0;const num=$('carga-num');const t0=performance.now();
+  (function contar(t){
+    n=Math.min(100,Math.round(Math.pow(Math.max(0,t-t0)/1500,.7)*100))||0;
+    num.textContent=n;
+    if(n<100)requestAnimationFrame(contar);
+    else setTimeout(()=>{carga.classList.add('fuera');setTimeout(arrancar,350);setTimeout(()=>carga.remove(),1300)},250);
+  })(t0);
+}
+
+/* ---------- Fotos con respaldo ---------- */
+document.querySelectorAll('.foto img').forEach(img=>{
+  const marcar=()=>{img.style.visibility='hidden';img.closest('.foto')?.classList.add('sin-img')};
+  if(img.complete&&img.naturalWidth===0)marcar();else img.addEventListener('error',marcar);
+});
+
+/* ---------- Revelado al hacer scroll ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.revela,.sube,.cortina,.gigante').forEach(el=>io.observe(el));
+
+/* ---------- Contadores ---------- */
+function iniciarCuentas(scope){
+  scope.querySelectorAll('[data-cuenta]').forEach(el=>{
+    const fin=parseFloat(el.dataset.cuenta),dec=+(el.dataset.dec||0),t0=performance.now(),dur=1600;
+    (function paso(t){const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=(fin*e).toFixed(dec);if(p<1)requestAnimationFrame(paso)})(t0);
+  });
+}
+
+/* ---------- Menú móvil ---------- */
+const btnMenu=$('abrir-menu'),nav=$('nav');
+btnMenu.onclick=()=>{const a=nav.classList.toggle('abierto');btnMenu.setAttribute('aria-expanded',a)};
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('abierto');btnMenu.setAttribute('aria-expanded',false)}));
+
+/* ---------- Estado y horario ---------- */
+const dias=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
+const ahora=new Date(),hoy=ahora.getDay(),min=ahora.getHours()*60+ahora.getMinutes();
+const abierto=hoy!==1&&min>=510&&min<1140;
+if(abierto)$('estado-txt').textContent='Abierto ahora, cerramos a las 19:00';
+else{$('estado').classList.add('cerrado');$('estado-txt').textContent=hoy===1?'Hoy lunes descansamos. Abrimos mañana a las 8:30':(min<510?'Abrimos hoy a las 8:30':(hoy===0?'Cerrado. Abrimos el martes a las 8:30':'Cerrado. Abrimos mañana a las 8:30'))}
+$('horario').innerHTML=[2,3,4,5,6,0,1].map(i=>`<tr class="${i===hoy?'hoy':''}"><td>${dias[i]}${i===hoy?' (hoy)':''}</td><td>${i===1?'Cerrado':'8:30 a 19:00'}</td></tr>`).join('');
+
+/* ---------- Carta con imagen flotante ---------- */
+const F={
+  corte:'https://images.pexels.com/photos/299348/pexels-photo-299348.jpeg?auto=compress&cs=tinysrgb&w=500',
+  cena:'https://images.pexels.com/photos/8697542/pexels-photo-8697542.jpeg?auto=compress&cs=tinysrgb&w=500',
+  postre:'https://images.pexels.com/photos/32084630/pexels-photo-32084630/free-photo-of-elegant-creme-brulee-dessert-presentation.jpeg?auto=compress&cs=tinysrgb&w=500',
+  postre2:'https://images.pexels.com/photos/32713512/pexels-photo-32713512/free-photo-of-elegant-gourmet-desserts-on-a-white-table.jpeg?auto=compress&cs=tinysrgb&w=500',
+  mesa:'https://images.pexels.com/photos/17001811/pexels-photo-17001811/free-photo-of-tableware-on-table-in-restaurant.jpeg?auto=compress&cs=tinysrgb&w=500'
+};
+const carta={
+  'Desayunos':[['Chilaquiles de la casa','Verdes o rojos, con arrachera o pollo, crema y queso','$135','mesa'],['Huevos al gusto','Con frijoles, chilaquiles y pan','$95','mesa'],['Molletes gratinados','Con pico de gallo','$85','mesa'],['Hot cakes','Con fruta y miel de maple','$90','postre2']],
+  'Cortes':[['Rib eye 400 g','Con papa al horno y verduras asadas','$395','corte'],['Arrachera de la casa','Con guacamole y frijoles charros','$265','cena'],['New York 350 g','Con mantequilla de hierbas','$345','corte'],['Parrillada para dos','Corte, chorizo, pollo y guarniciones','$520','cena']],
+  'Platos fuertes':[['Salmón a las hierbas','Con puré de papa y espárragos','$285','cena'],['Pollo a los tres quesos','Con arroz y verduras','$185','mesa'],['Pasta Alfredo con camarón','Crema y parmesano','$210','cena'],['Medallones al chipotle','Filete de res en salsa cremosa','$275','corte']],
+  'Postres':[['Pastel de chocolate tibio','Con helado de vainilla','$90','postre2'],['Cheesecake de frutos rojos','Receta de la casa','$85','postre2'],['Flan napolitano','Hecho aquí todos los días','$65','postre'],['Crème brûlée','Con azúcar quemada al momento','$80','postre']],
+  'Bebidas':[['Limonada','Natural, mineral o de frutos rojos','$55','mesa'],['Café de olla','Con canela y piloncillo','$40','mesa'],['Clericot','Jarra para compartir','$180','cena'],['Copa de vino tinto','De la casa','$110','cena']]
+};
+const tabs=$('tabs'),lista=$('platillos'),ind=$('indicador');
+function moverIndicador(b){ind.style.left=b.offsetLeft+'px';ind.style.width=b.offsetWidth+'px'}
+function mostrar(cat){
+  tabs.querySelectorAll('button').forEach(b=>{const on=b.textContent===cat;b.setAttribute('aria-selected',on);if(on)moverIndicador(b)});
+  lista.innerHTML=carta[cat].map((p,i)=>`<div class="platillo" data-img="${F[p[3]]}" style="animation-delay:${i*70}ms"><h3>${p[0]}</h3><span class="precio">${p[2]}</span><p>${p[1]}</p></div>`).join('');
+}
+Object.keys(carta).forEach(c=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=c;b.onclick=()=>mostrar(c);tabs.appendChild(b)});
+mostrar('Cortes');
+addEventListener('resize',()=>{const b=tabs.querySelector('[aria-selected=true]');if(b)moverIndicador(b)});
+
+/* ---------- Cursor, imagen flotante y botones magnéticos ---------- */
+const mouse={x:innerWidth/2,y:innerHeight/2};
+if(escritorio&&!reducido){
+  document.body.classList.add('con-cursor');
+  const cur=$('cursor'),punto=$('cursor-punto'),curTxt=$('cursor-txt'),flo=$('flotante'),floImg=flo.querySelector('img');
+  const c={x:mouse.x,y:mouse.y},f={x:mouse.x,y:mouse.y};
+  addEventListener('mousemove',e=>{mouse.x=e.clientX;mouse.y=e.clientY;punto.style.transform=`translate(${e.clientX}px,${e.clientY}px)`});
+  document.addEventListener('mouseover',e=>{
+    const fotoEl=e.target.closest('[data-cursor]'),enlace=e.target.closest('a,button,label,select,input'),plat=e.target.closest('.platillo');
+    cur.classList.toggle('grande',!!fotoEl&&!enlace);curTxt.textContent=fotoEl?fotoEl.dataset.cursor:'';
+    cur.classList.toggle('enlace',!!enlace);
+    if(plat){if(floImg.getAttribute('src')!==plat.dataset.img)floImg.src=plat.dataset.img;flo.classList.add('on')}else flo.classList.remove('on');
+  });
+  (function loop(){
+    c.x=lerp(c.x,mouse.x,.18);c.y=lerp(c.y,mouse.y,.18);cur.style.transform=`translate(${c.x}px,${c.y}px)`;
+    const fx=f.x,fy=f.y;f.x=lerp(f.x,mouse.x+30,.1);f.y=lerp(f.y,mouse.y-150,.1);
+    const rot=Math.max(-12,Math.min(12,(f.x-fx)*.6));
+    flo.style.left=f.x+'px';flo.style.top=f.y+'px';flo.style.rotate=rot+'deg';
+    requestAnimationFrame(loop);
+  })();
+  document.querySelectorAll('.magnetico').forEach(b=>{
+    b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.3}px,${(e.clientY-r.top-r.height/2)*.4}px)`});
+    b.addEventListener('mouseleave',()=>b.style.transform='');
+  });
+}
+
+/* ---------- Scroll: progreso, encabezado, parallax, marquesina, recorrido, pila ---------- */
+const prog=$('progreso'),cab=$('cabecera'),fp=$('foto-portada'),mq=$('marquesina'),rec=$('recorrido'),pista=$('pista'),cuenta=$('cuenta'),wa=$('wa-flotante');
+const tarjetas=[...document.querySelectorAll('.tarjeta')];
+let ultimoY=scrollY,mqX=0,vel=0,dir=1;
+function medirRecorrido(){
+  if(innerWidth<=980){rec.style.height='';return}
+  const extra=pista.scrollWidth-innerWidth+innerWidth*.05;
+  rec.style.height=(innerHeight+extra)+'px';
+}
+medirRecorrido();addEventListener('resize',medirRecorrido);addEventListener('load',medirRecorrido);
+function cuadro(){
+  const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
+  prog.style.transform=`scaleX(${max>0?y/max:0})`;
+  const d=y-ultimoY;vel=lerp(vel,d,.2);if(Math.abs(d)>0.5)dir=d>0?1:-1;
+  if(Math.abs(d)>4){cab.classList.toggle('oculta',d>0&&y>400)}
+  ultimoY=y;
+  wa.classList.toggle('on',y>innerHeight*.6);
+  if(!reducido){
+    if(fp&&innerWidth>980&&y<innerHeight*1.2)fp.style.transform=`translateY(${y*.12}px) scale(${1+y*.0002})`;
+    // Marquesina: se mueve sola y acelera con el scroll
+    mqX-=(.6+Math.abs(vel)*.25)*dir;
+    const mitad=mq.scrollWidth/2;if(mqX<=-mitad)mqX+=mitad;if(mqX>0)mqX-=mitad;
+    mq.style.transform=`translateX(${mqX}px)`;
+    // Recorrido horizontal
+    if(innerWidth>980){
+      const r=rec.getBoundingClientRect(),total=rec.offsetHeight-innerHeight;
+      const p=Math.min(1,Math.max(0,-r.top/total));
+      const dist=pista.scrollWidth-innerWidth+innerWidth*.05;
+      pista.style.transform=`translateX(${-p*dist}px)`;
+      cuenta.textContent=`${Math.min(5,1+Math.floor(p*5))} / 5`;
+    }
+    // Tarjetas apiladas: la de atrás se encoge
+    tarjetas.forEach((t,i)=>{const sig=tarjetas[i+1];if(!sig)return;
+      const r=sig.getBoundingClientRect(),inicio=innerHeight,fin=t.getBoundingClientRect().top+40;
+      const p=Math.min(1,Math.max(0,(inicio-r.top)/(inicio-fin)));
+      t.style.transform=`scale(${1-p*.06})`;t.style.filter=`brightness(${1-p*.15})`});
+  }
+  requestAnimationFrame(cuadro);
+}
+// duplicar marquesina para el bucle
+mq.innerHTML+=mq.innerHTML;
+requestAnimationFrame(cuadro);
+
+/* ---------- Cotizador e invitación ---------- */
+const tipos=[['XV años','Mis XV años'],['Boda','Nuestra boda'],['Bautizo','Mi bautizo'],['Cumpleaños','Mi cumpleaños'],['Primera comunión','Mi primera comunión'],['Empresa','Posada de']];
+const cont=$('tipos');
+tipos.forEach(([t],i)=>cont.insertAdjacentHTML('beforeend',`<input type="radio" name="tipo" id="t${i}" value="${t}" ${i===0?'checked':''}><label for="t${i}">${t}</label>`));
+const fecha=$('fecha');fecha.min=new Date().toISOString().split('T')[0];
+const fechaLarga=v=>{if(!v)return'';const[a,m,d]=v.split('-');return new Date(a,m-1,d).toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long',year:'numeric'})};
+let nombrePrevio='';
+function actualizar(){
+  const t=document.querySelector('input[name=tipo]:checked').value;
+  $('inv-tipo').textContent=tipos.find(x=>x[0]===t)[1];
+  const n=$('nombre').value.trim()||(t==='Boda'?'Ana y Luis':t==='Empresa'?'Tu empresa':'Valeria');
+  const el=$('inv-nombre');
+  if(n!==nombrePrevio){el.textContent=n;el.classList.remove('cambio');void el.offsetWidth;el.classList.add('cambio');nombrePrevio=n}
+  const f=fechaLarga(fecha.value);$('inv-fecha').textContent=f?f[0].toUpperCase()+f.slice(1):'Elige una fecha';
+  const p=$('paquete').value;$('inv-detalle').textContent=`${$('invitados').value||'?'} invitados, ${p==='Todavía no sé'?'paquete por definir':'paquete '+p}`;
+}
+['nombre','fecha','invitados','paquete'].forEach(id=>$(id).addEventListener('input',actualizar));
+cont.addEventListener('change',actualizar);
+document.querySelectorAll('[data-paquete]').forEach(a=>a.addEventListener('click',()=>{$('paquete').value=a.dataset.paquete;actualizar()}));
+actualizar();
+// Inclinación 3D de la invitación
+const inv=$('invitacion');
+if(escritorio&&!reducido){
+  inv.parentElement.addEventListener('mousemove',e=>{const r=inv.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+    inv.style.transform=`rotateY(${(x-.5)*14}deg) rotateX(${(.5-y)*10}deg)`;inv.style.setProperty('--bx',x*100+'%');inv.style.setProperty('--by',y*100+'%')});
+  inv.parentElement.addEventListener('mouseleave',()=>inv.style.transform='');
+}
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const t=document.querySelector('input[name=tipo]:checked').value;
+  const msg=`Hola, El Manjar. Quiero cotizar un evento.\n\nEvento: ${t}\nQuién celebra: ${$('nombre').value.trim()||'por definir'}\nFecha: ${fechaLarga(fecha.value)||'por definir'}\nInvitados: ${$('invitados').value}\nPaquete: ${$('paquete').value}\n\n¿Tienen esa fecha disponible y cuánto costaría?`;
+  registrar('cotizacion_whatsapp',{evento:t,paquete:$('paquete').value,invitados:$('invitados').value});
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');
+});
+wa.href=`https://wa.me/${WA}?text=${encodeURIComponent('Hola, vi su página y quiero información.')}`;
+
+/* ---------- Medición de resultados (Google Analytics opcional) ---------- */
+function registrar(nombre,datos){try{if(window.gtag)gtag('event',nombre,datos||{})}catch(e){}}
+if(AJUSTES.analitica){
+  const sc=document.createElement('script');sc.async=true;sc.src='https://www.googletagmanager.com/gtag/js?id='+AJUSTES.analitica;document.head.appendChild(sc);
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',AJUSTES.analitica);
+}
+wa.addEventListener('click',()=>registrar('whatsapp_flotante'));
+document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.addEventListener('click',()=>registrar('llamada')));
+document.querySelectorAll('a[href*="google.com/maps"]').forEach(a=>a.addEventListener('click',()=>registrar('como_llegar')));
+
+/* ---------- Reseñas ---------- */
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const rl=$('resenas-lista');
+if(AJUSTES.resenas.length){
+  rl.className='resenas-lista sube';
+  rl.innerHTML=AJUSTES.resenas.slice(0,3).map(r=>`<figure class="resena"><blockquote>“${esc(r.texto)}”</blockquote><cite>${esc(r.autor)}${r.detalle?', '+esc(r.detalle):''}</cite></figure>`).join('')
+    +'';
+  rl.insertAdjacentHTML('afterend',`<p class="aviso" style="margin-top:28px"><a href="${AJUSTES.resenasGoogle}" target="_blank" rel="noopener">Ver todas las reseñas en Google</a></p>`);
+}else{
+  rl.className='resenas-vacio sube';
+  rl.innerHTML=`<p>Familias de Chicoloapan ya celebraron aquí sus bodas, XV años y cumpleaños. Lee sus opiniones directamente en Google.</p><a class="boton contorno magnetico" href="${AJUSTES.resenasGoogle}" target="_blank" rel="noopener">Leer reseñas en Google</a>`;
+}
+io.observe(rl);
+
+/* ---------- Redes sociales (solo aparecen si se llenan en AJUSTES) ---------- */
+const redes=[['Facebook',AJUSTES.facebook],['Instagram',AJUSTES.instagram],['TikTok',AJUSTES.tiktok]].filter(r=>r[1]);
+$('redes').innerHTML=redes.map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join('');
+})();
+</script>
+</body>
+</html>
